@@ -2,6 +2,8 @@
 
 **Software Engineering Student at ESPRIT | Mobile, Backend & Full-Stack Development**
 
+🌐 **Portfolio:** [oussema-hafsi.vercel.app](https://oussema-hafsi.vercel.app)
+
 I build mobile and web applications, backend services, and software products that connect practical user experiences with reliable APIs. My main interests are mobile engineering, backend architecture, AI-powered applications, and automation.
 
 - 🎓 Software Engineering — ESPRIT, Tunisia
@@ -57,5 +59,6 @@ I focus on building clear, maintainable applications across mobile, web, and bac
 
 ## Connect
 
+- [Portfolio](https://oussema-hafsi.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/oussema-hafsi-466a54270/)
 - [GitHub](https://github.com/hafsioussema)
